@@ -4,6 +4,6 @@ Código fuente en su repositorio privado. Este repositorio público contiene exc
 
 ## Versión disponible
 
-**2.0.0** — [Descargar APK firmada](https://github.com/KoalaSan/krutinas-releases/releases/download/v2.0.0/Krutinas-2.0.0.apk) · [Versiones](https://github.com/KoalaSan/krutinas-releases/releases)
+**2.0.1** — [Descargar APK firmada](https://github.com/KoalaSan/krutinas-releases/releases/download/v2.0.1/Krutinas-2.0.1.apk) · [Versiones](https://github.com/KoalaSan/krutinas-releases/releases)
 
 Esta edición tiene identidad independiente: puede instalarse junto a una versión anterior. Conserva tus datos en la instalación anterior hasta verificar la migración. Las próximas actualizaciones se verificarán dentro de la aplicación a través de GitHub, mediante identidad, versión, certificado y SHA-256. Android confirma la instalación.
