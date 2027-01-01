@@ -1,9 +1,9 @@
-# krutinas — Descargas oficiales
+# Krutinas — Descargas oficiales
 
-Repositorio público dedicado exclusivamente a distribuir APK de krutinas y sus manifiestos de actualización. El código de la aplicación permanece privado en su repositorio independiente.
+Código fuente en su repositorio privado. Este repositorio público contiene exclusivamente versiones APK de distribución y metadatos de actualización.
 
-## Instalación y actualizaciones
+## Versión disponible
 
-[Versiones publicadas](https://github.com/KoalaSan/krutinas-releases/releases). Se publicarán únicamente compilaciones aprobadas y verificadas; por ahora, no hay una primera versión estable disponible en este canal.
+**2.0.0** — [Descargar APK firmada](https://github.com/KoalaSan/krutinas-releases/releases/download/v2.0.0/Krutinas-2.0.0.apk) · [Versiones](https://github.com/KoalaSan/krutinas-releases/releases)
 
-Las actualizaciones se descargarán desde este repositorio. La aplicación comprobará la versión, el paquete, la suma SHA-256 y la firma de Android antes de solicitar confirmación del instalador. No contiene claves, cuentas ni datos personales.
+Esta edición tiene identidad independiente: puede instalarse junto a una versión anterior. Conserva tus datos en la instalación anterior hasta verificar la migración. Las próximas actualizaciones se verificarán dentro de la aplicación a través de GitHub, mediante identidad, versión, certificado y SHA-256. Android confirma la instalación.
