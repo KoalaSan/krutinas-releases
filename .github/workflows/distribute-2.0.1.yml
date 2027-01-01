@@ -1,0 +1,22 @@
+name: Distribute signed APK 2.0.1
+on:
+  push:
+    branches: ['release/icons-v2.0.1']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          cd distribution/2.0.1
+          sha256sum -c SHA256SUMS.txt
+          test "$(gh release view --json tagName --jq .tagName)" = v2.0.0
+          gh release create v2.0.1 Krutinas-2.0.1.apk update.json SHA256SUMS.txt --target df95e266144da10622e8582311ea33235dee17a2 --title 'krutinas 2.0.1' --notes 'Nuevo icono adaptativo de estilo gótico y variante monocromática. Actualización para el paquete estable es.koalasan.krutinas.'
+          gh release view v2.0.1 --json assets --jq '.assets[].digest' | grep -Fx 'sha256:85c30e5cf1a9ffa08e2108112a730a823b169b60a1496966b4b4d97b8b0968b6'
+        env:
+          GH_TOKEN: ${{ github.token }}
